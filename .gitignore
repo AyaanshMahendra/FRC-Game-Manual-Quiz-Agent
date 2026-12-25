@@ -1,0 +1,31 @@
+# Secrets, API keys, and OAuth credentials
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+client_secret*.json
+token.json
+token*.pickle
+secrets/
+
+# Local source PDFs and generated chunk PDFs
+*.pdf
+chunk_*.pdf
+
+# Temporary and intermediate workspace files
+.tmp/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
